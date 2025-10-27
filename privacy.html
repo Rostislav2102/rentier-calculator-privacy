@@ -1,18 +1,216 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Rentier Calculator</title>
+    <style>
+        .lang-btn { 
+            margin: 5px; 
+            padding: 8px 15px; 
+            cursor: pointer; 
+            border: 1px solid #ddd; 
+            border-radius: 5px; 
+            background-color: #f5f5f5;
+        }
+        .active { 
+            background-color: #4CAF50; 
+            color: white; 
+        }
+        .lang-content { 
+            display: none; 
+        }
+        .lang-content.active { 
+            display: block; 
+        }
+        .contact-info { 
+            margin-top: 20px; 
+            padding: 15px; 
+            background-color: #f9f9f9; 
+            border-radius: 5px; 
+            border: 1px solid #e0e0e0;
+            color: #333; /* Добавлено: черный текст */
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333; /* Добавлено: черный текст по умолчанию */
+            margin: 20px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p>Rentier Calculator respects your privacy:</p>
-    <ul>
-        <li>📊 No data collection</li>
-        <li>🔒 No personal information stored</li>
-        <li>📱 All calculations happen locally on your device</li>
-        <li>🌐 No internet connection required</li>
-        <li>🚫 No third-party sharing</li>
-    </ul>
-    <p>Contact: Not required - no data collection</p>
+    <div style="text-align: center; margin: 20px 0;">
+        <button class="lang-btn active" onclick="switchLanguage('en')">English</button>
+        <button class="lang-btn" onclick="switchLanguage('ru')">Русский</button>
+        <button class="lang-btn" onclick="switchLanguage('es')">Español</button>
+        <button class="lang-btn" onclick="switchLanguage('fr')">Français</button>
+        <button class="lang-btn" onclick="switchLanguage('de')">Deutsch</button>
+        <button class="lang-btn" onclick="switchLanguage('zh')">中文</button>
+    </div>
+
+    <!-- English Version -->
+    <div id="en" class="lang-content active">
+        <h1>Privacy Policy</h1>
+        <p>Rentier Calculator respects your privacy:</p>
+        <ul>
+            <li>📊 No data collection</li>
+            <li>🔒 No personal information stored</li>
+            <li>📱 All calculations happen locally on your device</li>
+            <li>🌐 No internet connection required</li>
+            <li>🚫 No third-party sharing</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>Contact:</strong></p>
+            <p>Name: Rostislav Solonetskiy</p>
+            <p>Email: <a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <!-- Russian Version -->
+    <div id="ru" class="lang-content">
+        <h1>Политика конфиденциальности</h1>
+        <p>Rentier Calculator уважает вашу конфиденциальность:</p>
+        <ul>
+            <li>📊 Нет сбора данных</li>
+            <li>🔒 Личная информация не сохраняется</li>
+            <li>📱 Все вычисления происходят локально на вашем устройстве</li>
+            <li>🌐 Не требуется подключение к интернету</li>
+            <li>🚫 Нет передачи данных третьим лицам</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>Контакты:</strong></p>
+            <p>Имя: Ростислав Солонецкий</p>
+            <p>Email: <a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <!-- Spanish Version -->
+    <div id="es" class="lang-content">
+        <h1>Política de Privacidad</h1>
+        <p>Rentier Calculator respeta su privacidad:</p>
+        <ul>
+            <li>📊 Sin recopilación de datos</li>
+            <li>🔒 No se almacena información personal</li>
+            <li>📱 Todos los cálculos se realizan localmente en su dispositivo</li>
+            <li>🌐 No se requiere conexión a internet</li>
+            <li>🚫 Sin compartir con terceros</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>Contacto:</strong></p>
+            <p>Nombre: Rostislav Solonetskiy</p>
+            <p>Email: <a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <!-- French Version -->
+    <div id="fr" class="lang-content">
+        <h1>Politique de Confidentialité</h1>
+        <p>Rentier Calculator respecte votre vie privée :</p>
+        <ul>
+            <li>📊 Aucune collecte de données</li>
+            <li>🔒 Aucune information personnelle stockée</li>
+            <li>📱 Tous les calculs sont effectués localement sur votre appareil</li>
+            <li>🌐 Aucune connexion internet requise</li>
+            <li>🚫 Pas de partage avec des tiers</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>Contact :</strong></p>
+            <p>Nom : Rostislav Solonetskiy</p>
+            <p>Email : <a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <!-- German Version -->
+    <div id="de" class="lang-content">
+        <h1>Datenschutzerklärung</h1>
+        <p>Rentier Calculator respektiert Ihre Privatsphäre:</p>
+        <ul>
+            <li>📊 Keine Datenerfassung</li>
+            <li>🔒 Keine Speicherung persönlicher Informationen</li>
+            <li>📱 Alle Berechnungen erfolgen lokal auf Ihrem Gerät</li>
+            <li>🌐 Keine Internetverbindung erforderlich</li>
+            <li>🚫 Keine Weitergabe an Dritte</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>Kontakt:</strong></p>
+            <p>Name: Rostislav Solonetskiy</p>
+            <p>Email: <a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <!-- Chinese Version -->
+    <div id="zh" class="lang-content">
+        <h1>隐私政策</h1>
+        <p>Rentier Calculator 尊重您的隐私：</p>
+        <ul>
+            <li>📊 不收集数据</li>
+            <li>🔒 不存储个人信息</li>
+            <li>📱 所有计算在您的设备本地进行</li>
+            <li>🌐 不需要互联网连接</li>
+            <li>🚫 不与第三方共享数据</li>
+        </ul>
+        <div class="contact-info">
+            <p><strong>联系方式：</strong></p>
+            <p>姓名：Rostislav Solonetskiy</p>
+            <p>邮箱：<a href="mailto:rsolonetskiy@mail.ru">rsolonetskiy@mail.ru</a></p>
+        </div>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            // Hide all language content
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Show selected language content
+            document.getElementById(lang).classList.add('active');
+            
+            // Update button states
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        // Detect browser language and switch accordingly
+        const userLang = navigator.language || navigator.userLanguage;
+        const supportedLangs = ['en', 'ru', 'es', 'fr', 'de', 'zh'];
+        const defaultLang = 'en';
+        
+        // Extract primary language code (e.g., 'en' from 'en-US')
+        const primaryLang = userLang.split('-')[0];
+        
+        // Switch to detected language if supported, otherwise use default
+        const targetLang = supportedLangs.includes(primaryLang) ? primaryLang : defaultLang;
+        
+        // Auto-switch on page load (only if not already manually selected)
+        window.addEventListener('load', function() {
+            if (!localStorage.getItem('languageManuallySelected')) {
+                // Find and click the correct language button
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    if (btn.textContent.toLowerCase().includes(targetLang) || 
+                        (targetLang === 'zh' && btn.textContent === '中文')) {
+                        btn.click();
+                    }
+                });
+            }
+        });
+
+        // Remember manual language selection
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                localStorage.setItem('languageManuallySelected', 'true');
+            });
+        });
+    </script>
 </body>
 </html>
